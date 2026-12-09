@@ -1,5 +1,7 @@
 # My Web Development Journey
 
+> **Retired.** These early web development exercises are preserved as learning examples. Use the project index below to browse them.
+
 This repository consists of the projects and apps that I have developed during my journey while learning Web development.
 
 ## Projects
