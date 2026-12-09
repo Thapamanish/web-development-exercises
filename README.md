@@ -1,8 +1,10 @@
-# My Web Development Journey
+# Web Development Exercises
 
-> **Retired.** These early web development exercises are preserved as learning examples. Use the project index below to browse them.
+**Status** · Archived.
 
-This repository consists of the projects and apps that I have developed during my journey while learning Web development.
+A collection of small browser projects built while learning HTML, CSS, and JavaScript.
+
+Start with the [score keeper](Score%20keeper/scoreKeeper.html) or [to-do list](Simple%20todo%20list/todo.html). Their HTML files are the entry points. The collection also includes layout exercises such as the [pricing panel](Pricing%20panel/price.html).
 
 ## Projects
 
